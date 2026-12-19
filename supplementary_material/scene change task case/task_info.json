@@ -1,0 +1,33 @@
+{
+    "id": 5,
+    "scene": "FloorPlan1",
+    "resolution": 1000,
+    "task_type": "remove",
+    "target_type": "Kettle",
+    "target_id": "Kettle|+01.04|+00.90|-02.60",
+    "action_script": [
+        {
+            "action": "DisableObject",
+            "objectId": "Kettle|+01.04|+00.90|-02.60"
+        }
+    ],
+    "init_rgb": "init_rgb.png",
+    "init_depth": "init_depth.bin",
+    "init_c2w_path": "init_c2w.json",
+    "init_pose": {
+        "x": 0.5,
+        "y": 0.900999128818512,
+        "z": -1.5,
+        "rotation": 135.0,
+        "standing": true,
+        "horizon": 0.0
+    },
+    "init_view_bbox": [
+        626,
+        710,
+        718,
+        817
+    ],
+    "ori_bbox": null,
+    "task_success": true
+}
