@@ -6,7 +6,9 @@ Accepted for publication in **IEEE Transactions on Automation Science and Engine
 
 **Authors:** [Bin Fu](https://github.com/FuBin29), Jialin Li, Bin Zhang, [Ruiping Wang](https://rpwang.net), and [Xilin Chen](http://vipl.ict.ac.cn/people/_xlchen/)
 
-**Affiliation:** Institute of Computing Technology, Chinese Academy of Sciences
+**Affiliations:** The authors are with the Key Laboratory of AI Safety of Chinese Academy of Sciences (CAS), Institute of Computing Technology, CAS, Beijing, 100190, China, and also with University of Chinese Academy of Sciences, Beijing, 100049, China.
+
+**Emails:** bin.fu@vipl.ict.ac.cn; jialin.li@vipl.ict.ac.cn; bin.zhang@vipl.ict.ac.cn; wangruiping@ict.ac.cn; xlchen@ict.ac.cn
 
 [Project Page](https://vipl-vsu.github.io/GS-SDE/) | [Supplementary Materials](./supplementary_material/) | [arXiv](https://arxiv.org/pdf/2503.17733)
 
