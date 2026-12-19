@@ -4,37 +4,52 @@
     <meta charset="utf-8" />
     <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
     <!-- Replace the content tag with appropriate information -->
-    <meta name="description" content="DESCRIPTION META TAG" />
-    <meta property="og:title" content="SOCIAL MEDIA TITLE TAG" />
+    <meta
+      name="description"
+      content="GS-SDE is a closed-loop scene-adaptation system for maintaining the latest stable 3D Gaussian Splatting scene representation in semi-dynamic environments."
+    />
+    <meta
+      property="og:title"
+      content="GS-SDE: 3D Gaussian Splatting-based Adaptive Scene Modeling in Semi-Dynamic Environments"
+    />
     <meta
       property="og:description"
-      content="SOCIAL MEDIA DESCRIPTION TAG TAG"
+      content="GS-SDE is a closed-loop scene-adaptation system for maintaining the latest stable 3D Gaussian Splatting scene representation in semi-dynamic environments."
     />
-    <meta property="og:url" content="URL OF THE WEBSITE" />
+    <meta property="og:url" content="https://vipl-vsu.github.io/GS-SDE/" />
     <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-    <meta property="og:image" content="static/image/your_banner_image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image"
+      content="https://vipl-vsu.github.io/GS-SDE/static/images/fig-head.png"
+    />
+    <meta property="og:image:width" content="1850" />
+    <meta property="og:image:height" content="915" />
 
-    <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG" />
+    <meta
+      name="twitter:title"
+      content="GS-SDE: 3D Gaussian Splatting-based Adaptive Scene Modeling in Semi-Dynamic Environments"
+    />
     <meta
       name="twitter:description"
-      content="TWITTER BANNER DESCRIPTION META TAG"
+      content="GS-SDE is a closed-loop scene-adaptation system for maintaining the latest stable 3D Gaussian Splatting scene representation in semi-dynamic environments."
     />
     <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
     <meta
       name="twitter:image"
-      content="static/images/your_twitter_banner_image.png"
+      content="https://vipl-vsu.github.io/GS-SDE/static/images/fig-head.png"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <!-- Keywords for your paper to be indexed by-->
-    <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE" />
+    <meta
+      name="keywords"
+      content="Semi-dynamic scene adaptation, 3D Gaussian Splatting, single-image change detection, scene change benchmarking"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Title -->
     <title>
-      GS-LTS: 3D Gaussian Splatting-Based Adaptive Modeling for Long-Term
-      Service Robots
+      GS-SDE: 3D Gaussian Splatting-based Adaptive Scene Modeling in
+      Semi-Dynamic Environments
     </title>
     <link rel="icon" type="image/x-icon" href="static/images/favicon.ico" />
     <link
@@ -66,8 +81,8 @@
           <div class="columns is-centered">
             <div class="column has-text-centered">
               <h1 class="title is-1 publication-title">
-                GS-LTS: 3D Gaussian Splatting-Based Adaptive Modeling for
-                Long-Term Service Robots
+                GS-SDE: 3D Gaussian Splatting-based Adaptive Scene Modeling in
+                Semi-Dynamic Environments
               </h1>
               <div class="is-size-5 publication-authors">
                 <!-- Paper authors -->
@@ -94,7 +109,8 @@
               <div class="is-size-5 publication-authors">
                 <span class="author-block"
                   >Institute of Computing Technology, Chinese Academy of
-                  Sciences<br />Submit to IROS 2025</span
+                  Sciences<br />Accepted to IEEE Transactions on Automation
+                  Science and Engineering (TASE)</span
                 >
                 <!-- <span class="eql-cntrb"
                   ><small
@@ -122,7 +138,7 @@
                   <!-- Github link -->
                   <span class="link-block">
                     <a
-                      href="https://github.com/VIPL-VSU/3DGS-LTS"
+                      href="https://github.com/VIPL-VSU/GS-SDE"
                       target="_blank"
                       class="external-link button is-normal is-rounded is-dark"
                     >
@@ -133,19 +149,6 @@
                     </a>
                   </span>
 
-                  <!-- ArXiv abstract Link -->
-                  <span class="link-block">
-                    <a
-                      href="https://arxiv.org/pdf/2503.17733"
-                      target="_blank"
-                      class="external-link button is-normal is-rounded is-dark"
-                    >
-                      <span class="icon">
-                        <i class="ai ai-arxiv"></i>
-                      </span>
-                      <span>arXiv</span>
-                    </a>
-                  </span>
                 </div>
               </div>
             </div>
@@ -180,28 +183,39 @@
             <h2 class="title is-3">Abstract</h2>
             <div class="content has-text-justified">
               <p>
-                3D Gaussian Splatting (3DGS) has garnered significant attention
-                in robotics for its explicit, high fidelity dense scene
-                representation, demonstrating strong potential for robotic
-                applications. However, 3DGS-based methods in robotics primarily
-                focus on static scenes, with limited attention to the dynamic
-                scene changes essential for long-term service robots. These
-                robots demand sustained task execution and efficient scene
-                updates—challenges current approaches fail to meet. To address
-                these limitations, we propose GS-LTS (Gaussian Splatting for
-                Long-Term Service), a 3DGS-based system enabling indoor robots
-                to manage diverse tasks in dynamic environments over time.
-                GS-LTS detects scene changes (e.g., object addition or removal)
-                via single-image change detection, employs a rule-based policy
-                to autonomously collect multi-view observations, and efficiently
-                updates the scene representation through Gaussian editing.
-                Additionally, we propose a simulation-based benchmark that
-                automatically generates scene change data as compact
-                configuration scripts, providing a standardized, user-friendly
-                evaluation benchmark. Experimental results demonstrate GS-LTS's
-                advantages in reconstruction, navigation, and superior scene
-                updates—faster and higher quality than the image training
-                baseline—advancing 3DGS for long-term robotic operations.
+                Semi-dynamic environments, characterized by a stable global
+                structure interspersed with discrete, occasional object changes
+                (e.g., additions or removals), represent a unique and ubiquitous
+                category of real-world operational settings. In such
+                environments, the pivotal challenge for robotic systems is
+                ensuring accurate change detection and efficient, low-cost scene
+                updates to maintain long-term autonomy. However, existing
+                robotic research predominantly targets either strictly static
+                scenes or highly dynamic environments containing continuous
+                motion, leaving the specific adaptability requirements of
+                semi-dynamic settings under-explored. To this end, we propose
+                GS-SDE (Gaussian Splatting in Semi-Dynamic Environments), a
+                closed-loop scene-adaptation system for maintaining the latest
+                stable scene state. Specifically, GS-SDE compares current
+                observations with pose-matched renderings of the stored scene
+                using a dual-branch detector that combines pixel- and
+                feature-level discrepancies, while a pose-registered controller
+                performs these comparisons intermittently during robot motion.
+                Once a change is localized, a map-based planner selects
+                reachable, target-facing, complementary views, and change-aware
+                Gaussian pre-editing removes obsolete primitives and initializes
+                newly observed surfaces from depth before local refinement with
+                unchanged Gaussians frozen. Additionally, we introduce a
+                scalable simulation benchmark that supports systematic and
+                reproducible evaluation of object-level scene adaptation under
+                individual and repeated scene changes. Extensive experiments
+                demonstrate that GS-SDE effectively localizes scene changes and
+                improves changed-region reconstruction while preserving
+                unchanged scene content; the updated representations also
+                restore downstream localization of changed objects. These
+                results demonstrate the effectiveness and practical value of
+                GS-SDE for maintaining up-to-date 3DGS representations in
+                semi-dynamic robotic environments.
               </p>
             </div>
           </div>
@@ -216,24 +230,24 @@
         <div class="container is-max-desktop content">
           <div class="columns is-centered">
             <div class="column is-full">
-              <h2 class="title is-3">Common Scene Changes</h2>
+              <h2 class="title is-3">Semi-Dynamic Environments</h2>
               <div class="content has-text-justified">
                 <div
                   style="display: flex; justify-content: center; margin: 20px 0"
                 >
                   <img
                     src="static/images/fig-head.png"
-                    alt="Common Scene Changes"
+                    alt="Semi-dynamic environments involve object additions, removals, relocations, and appearance changes over time."
                     class="blend-img-background"
                     style="max-width: 75%; height: auto"
                   />
                 </div>
                 <p>
-                  The real-world environments involves object changes, as
-                  illustrated in the figure. In such environments, the robot
-                  must continuously observe the scene, autonomously detect
-                  changes, and update its scene representation to maintain
-                  accuracy.
+                  Semi-dynamic environments involve occasional object additions,
+                  removals, relocations, and even appearance changes over time.
+                  Robots must adapt and keep their scene representations up to
+                  date to ensure high-quality, reliable task execution over
+                  extended periods in such environments.
                 </p>
               </div>
             </div>
@@ -248,37 +262,36 @@
           <div class="columns is-centered">
             <div class="column is-full">
               <div class="content">
-                <h2 class="title is-3">GS-LTS System</h2>
+                <h2 class="title is-3">GS-SDE System</h2>
                 <div class="level-set has-text-justified">
                   <p>
                     <img
                       src="static/images/fig-main.png"
-                      alt="Sizes of model trees"
+                      alt="Overview of the GS-SDE system"
                       class="blend-img-background center-image"
                       style="max-width: 100%; height: auto"
                     />
                   </p>
                   <p>
-                    we propose GS-LTS, a 3DGS-based system designed for
-                    Long-Term Service robots in indoor environments. The GS-LTS
-                    framework integrates four key modules: (1) Gaussian Mapping
-                    Engine, which constructs a semantic-aware 3DGS
-                    representation, integrating geometry, visual appearance, and
-                    semantics; (2) Multi-Task Executor, which helps robots
-                    perform downstream tasks like object navigation using the
-                    informative 3DGS representation; (3) Change Detection Unit,
-                    a long-running module that detects scene changes at a
-                    specified frequency by comparing the robot's current RGB
-                    observations with historical 3DGS-rendered images, locating
-                    altered regions and analyzing change types and positions;
-                    and (4) Active Scene Updater, which is guided by a
-                    rule-based policy, directs the robot to collect multi-view
-                    images around detected areas, and applies pre-editing and
-                    fine-tuning to dynamically update the 3DGS representation
-                    based on the detect change type and new observations.
-                    Together, these components enable the robot to adapt to
-                    evolving surroundings while maintaining robust performance
-                    over extended periods.
+                    GS-SDE is a 3DGS-based system that adaptively models
+                    evolving scenes to support reliable long-term robotic
+                    autonomy. The framework integrates four key modules: (1) the
+                    3DGS Mapping Engine, which constructs a semantic-aware base
+                    representation integrating geometry, visual appearance, and
+                    semantics; (2) the Embodied-Task Executor, which utilizes
+                    this representation to support downstream embodied tasks
+                    such as object navigation; (3) the Change Detection Unit,
+                    which compares current RGB observations with pose-matched
+                    historical renderings through pixel- and feature-level
+                    differences, localizes object-level changes, and uses a
+                    pose-registered intermittent controller during robot motion;
+                    and (4) the Active Scene Updater, which plans reachable
+                    target-facing views on a top-down map, performs change-aware
+                    Gaussian pre-editing, and locally refines the affected
+                    Gaussians while freezing the remaining representation. This
+                    integrated framework maintains an up-to-date scene
+                    representation for downstream tasks while limiting
+                    modification of unchanged regions.
                   </p>
                 </div>
               </div>
@@ -300,18 +313,22 @@
                 >
                   <img
                     src="static/images/fig-update.png"
-                    alt="Common Scene Changes"
+                    alt="Qualitative comparison of end-to-end atomic scene adaptation for addition, removal, and relocation cases."
                     class="blend-img-background"
                     style="max-width: 80%; height: auto"
                   />
                 </div>
                 <p>
-                  This figure presents the quantitative results of GS-LTS,
-                  showcasing one representative case from each of three scene
-                  changes. The rendering results more intuitively demonstrate
-                  that GS-LTS achieves superior and faster scene update
-                  capabilities, while the baseline method requires significantly
-                  more iterations to obtain comparable outcomes.
+                  Qualitative comparison of end-to-end atomic scene adaptation
+                  for representative addition, removal, and relocation cases.
+                  Each row shows the post-change ground truth and the
+                  reconstructions produced by Baseline, CL-Splats, and GS-SDE
+                  after 250 refinement iterations. Red boxes indicate the edited
+                  regions. GS-SDE more faithfully reconstructs the changed
+                  content while reducing residual artifacts around the edited
+                  regions. Among the update methods, GS-SDE achieves the best
+                  object-region and full-image quality together with the lowest
+                  depth MAE.
                 </p>
               </div>
             </div>
@@ -329,17 +346,28 @@
                 <h2 class="title is-3">Conclusion</h2>
                 <div class="level-set has-text-justified">
                   <p>
-                    In this work, we introduce GS-LTS, a 3DGS-based system
-                    designed for long-term service robots operating in dynamic
-                    environments. By integrating object-level change detection,
-                    multi-view observation, and efficient Gaussian editing-based
-                    scene updates, GS-LTS enables robots to adapt to scene
-                    variations over time. Additionally, we propose a scalable
-                    simulation benchmark for evaluating object-level scene
-                    changes, facilitating systematic assessment and sim-to-real
-                    transfer. Experimental results demonstrate that GS-LTS
-                    achieves faster and higher-quality scene updates, advancing
-                    the applicability of 3DGS for long-term robotic operations.
+                    In this work, we present GS-SDE, a 3DGS-based system for
+                    adaptive scene modeling in semi-dynamic environments. By
+                    integrating pose-registered change detection during robot
+                    motion, map-based active data collection, and change-aware
+                    Gaussian pre-editing with local refinement, GS-SDE updates
+                    affected regions while limiting changes to the remaining
+                    scene representation. To evaluate these capabilities, we
+                    introduce a scalable simulation benchmark for systematic
+                    evaluation of object-level scene adaptation. Experiments
+                    demonstrate accurate change localization and improved
+                    changed-region reconstruction while preserving unchanged
+                    content, with scene updates also recovering localization of
+                    changed objects.
+                  </p>
+                  <p>
+                    While the results demonstrate the effectiveness of GS-SDE
+                    for semi-dynamic scene adaptation, practical deployment
+                    still faces challenges in registration, observation quality,
+                    and computational cost. Future work will improve
+                    registration and visibility-aware adaptation, reduce
+                    computational overhead, and extend the framework to broader
+                    dynamic settings and larger-scale real-world evaluation.
                   </p>
                 </div>
               </div>

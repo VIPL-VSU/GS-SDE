@@ -1,7 +1,7 @@
 # GS-SDE
 
-This repository contains the official implementation of **GS-LTS: 3D Gaussian Splatting-Based Adaptive Modeling for Long-Term Service Robots**.
+This repository contains the official implementation of **GS-SDE: 3D Gaussian Splatting-based Adaptive Scene Modeling in Semi-Dynamic Environments**.
 
-- [Paper on arXiv](https://arxiv.org/abs/2503.17733)
+Accepted to IEEE Transactions on Automation Science and Engineering (TASE).
 
 > **Note:** This repository was previously named `3DGS-LTS`.
